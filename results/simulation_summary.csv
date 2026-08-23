@@ -1,0 +1,2 @@
+random_seed,mutation_simulations,mutation_rate_per_division,division_rate_per_day,mutation_duration_days,mean_simulated_mutations,absorption_simulations,initial_mutant_population,total_population_size,relative_mutant_fitness,differentiation_rate,extinction_events,fixation_events,estimated_extinction_probability,estimated_fixation_probability,mean_fixation_time_conditional_model_units
+2026,2000,20.0,2.0,50.0,1992.37,5000,1,200,2.3,0.03,2157,2843,0.4314,0.5686,444.6837383127858
